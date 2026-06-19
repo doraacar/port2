@@ -1,0 +1,94 @@
+{
+  "navbar": {
+    "home": "Ana Sayfa",
+    "services": "Hizmetlerimiz",
+    "references": "Referanslar",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "cta": "Teklif Al"
+  },
+  "hero": {
+    "badge": "Küresel Ticaret ve Rafineri Tedarik Uzmanı",
+    "titleHighlight": "Güvenilir",
+    "title": "Küresel Rafinerilere Genel Tedarik ve Trading Çözümleri",
+    "subtitle": "Port TC olarak, dünya çapında petrol, gaz ve ağır sanayi rafinerilerine endüstriyel ekipman, hammadde ve operasyonel malzeme tedariği sağlıyor; uluslararası ticaret operasyonlarınızı güvenle yönetiyoruz.",
+    "ctaPrimary": "Hizmetlerimizi İnceleyin",
+    "ctaSecondary": "Bizimle İletişime Geçin"
+  },
+  "stats": {
+    "experience": "Yıllık Deneyim",
+    "partnerships": "Global Ortaklık",
+    "supply": "Kesintisiz Tedarik",
+    "satisfaction": "Müşteri Memnuniyeti"
+  },
+  "services": {
+    "badge": "Hizmetlerimiz",
+    "title": "Endüstriyel ve Ticari Çözümler",
+    "subtitle": "Rafineri tedarikinden küresel ticarete, tüm operasyonel ihtiyaçlarınız için kapsamlı hizmet portföyümüz.",
+    "refinery": {
+      "title": "Rafineri Genel Tedarigi",
+      "description": "Endüstriyel ekipman, hammadde ve operasyonel parça tedariği konusunda uzmanlaşmış ekibimizle, rafinerilerinizin kesintisiz üretim süreçlerini destekliyoruz."
+    },
+    "trading": {
+      "title": "Global Trading & Ticaret",
+      "description": "Uluslararası pazar yönetimi, lojistik koordinasyonu ve gümrük operasyonlarıyla küresel ticaretinizi güvenle büyütüyoruz."
+    },
+    "supplyChain": {
+      "title": "Tedarik Zinciri Yönetimi",
+      "description": "Uçtan uca tedarik zinciri çözümlerimizle, zamanında teslimat, envanter optimizasyonu ve maliyet verimliliği sağlıyoruz."
+    }
+  },
+  "partners": {
+    "badge": "İş Ortaklarımız",
+    "title": "Global Referanslar ve Partnerler",
+    "subtitle": "Dünya çapında güvenilir iş ortaklarımızla birlikte, sektörün en büyük oyuncularına hizmet veriyoruz."
+  },
+  "about": {
+    "badge": "Hakkımızda",
+    "title": "Yüksek Değerli Küresel Ticarette Güvenilir Ortağınız",
+    "paragraph1": "Port TC, küresel petrol, gaz ve ağır sanayi sektörlerinde genel tedarik ve uluslararası ticaret operasyonlarında uzmanlaşmış bir kuruluştur. Türkiye merkezli operasyonlarımızla, Avrupa, Ortadoğu ve Asya pazarlarına kesintisiz hizmet sunuyoruz.",
+    "paragraph2": "Müşterilerimizin operasyonel verimliliğini artırmak, maliyetleri optimize etmek ve tedarik zinciri risklerini minimize etmek için yenilikçi çözümler geliştiriyoruz.",
+    "experience": "10+ Yıllık Sektör Deneyimi",
+    "mission": "Misyon",
+    "missionText": "Sürdürülebilir tedarik",
+    "quality": "Kalite",
+    "qualityText": "En yüksek standartlar",
+    "team": "Ekip",
+    "teamText": "Deneyimli uzmanlar"
+  },
+  "contact": {
+    "badge": "İletişim",
+    "title": "Teklif İsteyin / İletişime Geçin",
+    "subtitle": "Projeleriniz ve tedarik ihtiyaçlarınız için bizimle iletişime geçin. Uzman ekibimiz en kısa sürede size dönüş sağlayacaktır.",
+    "companyName": "Şirket Adı",
+    "companyNamePlaceholder": "Şirket adınız",
+    "fullName": "Ad Soyad",
+    "fullNamePlaceholder": "Adınız ve soyadınız",
+    "email": "E-posta Adresi",
+    "emailPlaceholder": "ornek@firma.com",
+    "message": "Mesajınız",
+    "messagePlaceholder": "Tedarik ihtiyaçlarınızı ve projelerinizi kısaca açıklayın...",
+    "submit": "Gönder",
+    "submitting": "Gönderiliyor...",
+    "success": "Başarıyla Gönderildi",
+    "successMessage": "Mesajınız başarıyla alındı! En kısa sürede size dönüş yapacağız.",
+    "error": "Bir hata oluştu. Lütfen tekrar deneyin.",
+    "errorConnection": "Bağlantı hatası. Lütfen tekrar deneyin."
+  },
+  "footer": {
+    "description": "Küresel rafineri tedarik ve uluslararası ticaret operasyonlarında güvenilir iş ortağınız.",
+    "corporate": "Kurumsal",
+    "services": "Hizmetler",
+    "contact": "İletişim",
+    "address": "Duvarci Sokak No1 D3 34347 Ortakoy ISTANBUL / Turkey",
+    "phone": "+90 212 337 37 44",
+    "email": "info@porttc.com.tr",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "copyright": "© {{year}} Port TC Ticaret A.Ş. Tüm hakları saklıdır.",
+    "refinerySupply": "Rafineri Tedariki",
+    "globalTrading": "Global Trading",
+    "supplyChain": "Tedarik Zinciri",
+    "logistics": "Lojistik"
+  }
+}

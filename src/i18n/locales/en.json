@@ -1,0 +1,94 @@
+{
+  "navbar": {
+    "home": "Home",
+    "services": "Services",
+    "references": "References",
+    "about": "About Us",
+    "contact": "Contact",
+    "cta": "Get a Quote"
+  },
+  "hero": {
+    "badge": "Global Trade & Refinery Supply Expert",
+    "titleHighlight": "Reliable",
+    "title": "General Supply and Trading Solutions for Global Refineries",
+    "subtitle": "As Port TC, we provide industrial equipment, raw materials, and operational supply chain management to oil, gas, and heavy industry refineries worldwide.",
+    "ctaPrimary": "Explore Our Services",
+    "ctaSecondary": "Contact Us"
+  },
+  "stats": {
+    "experience": "Years of Experience",
+    "partnerships": "Global Partnerships",
+    "supply": "24/7 Uninterrupted Supply",
+    "satisfaction": "Customer Satisfaction"
+  },
+  "services": {
+    "badge": "Our Services",
+    "title": "Industrial and Commercial Solutions",
+    "subtitle": "Comprehensive service portfolio for all your operational needs, from refinery supply to global trade.",
+    "refinery": {
+      "title": "Refinery General Supply",
+      "description": "Supply of industrial equipment, raw materials, and critical operational spare parts."
+    },
+    "trading": {
+      "title": "Global Trading",
+      "description": "International market management, commodity trading, and strategic cross-border commerce."
+    },
+    "supplyChain": {
+      "title": "Supply Chain Management",
+      "description": "End-to-end secure, optimized, and on-time industrial logistics delivery."
+    }
+  },
+  "partners": {
+    "badge": "Our Partners",
+    "title": "Global References and Partners",
+    "subtitle": "Alongside our trusted partners worldwide, we serve the industry's largest players."
+  },
+  "about": {
+    "badge": "About Us",
+    "title": "Your Trusted Partner in High-Value Global Trade",
+    "paragraph1": "Port TC is an organization specializing in general supply and international trade operations within the global oil, gas, and heavy industry sectors. Based in Turkey, we provide uninterrupted services to markets across Europe, the Middle East, and Asia.",
+    "paragraph2": "We develop innovative solutions to enhance our clients' operational efficiency, optimize costs, and minimize supply chain risks.",
+    "experience": "10+ Years of Industry Experience",
+    "mission": "Mission",
+    "missionText": "Sustainable supply",
+    "quality": "Quality",
+    "qualityText": "Highest standards",
+    "team": "Team",
+    "teamText": "Experienced experts"
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Get a Quote / Contact Us",
+    "subtitle": "Get in touch with us for your projects and supply needs. Our expert team will respond as soon as possible.",
+    "companyName": "Company Name",
+    "companyNamePlaceholder": "Your company name",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Your first and last name",
+    "email": "Email Address",
+    "emailPlaceholder": "example@company.com",
+    "message": "Message",
+    "messagePlaceholder": "Briefly describe your supply needs and projects...",
+    "submit": "Send",
+    "submitting": "Sending...",
+    "success": "Sent Successfully",
+    "successMessage": "Your message has been received successfully! We will get back to you as soon as possible.",
+    "error": "An error occurred. Please try again.",
+    "errorConnection": "Connection error. Please try again."
+  },
+  "footer": {
+    "description": "Your trusted partner in global refinery supply and international trade operations.",
+    "corporate": "Corporate",
+    "services": "Services",
+    "contact": "Contact",
+    "address": "Duvarci Sokak No1 D3 34347 Ortakoy ISTANBUL / Turkey",
+    "phone": "+90 212 337 37 44",
+    "email": "info@porttc.com.tr",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "copyright": "© {{year}} Port TC Ticaret A.Ş. All rights reserved.",
+    "refinerySupply": "Refinery Supply",
+    "globalTrading": "Global Trading",
+    "supplyChain": "Supply Chain",
+    "logistics": "Logistics"
+  }
+}
